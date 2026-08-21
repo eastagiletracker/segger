@@ -207,4 +207,5 @@ __marimo__/
 .dev/*
 *.pyc
 *memray*
-nvidia/
+rmm_log.txt
+/nvidia/
