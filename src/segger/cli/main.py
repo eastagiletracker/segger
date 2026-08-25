@@ -1,12 +1,13 @@
 from cyclopts import App
+from segger import configure_memory
 from .segment import segment
 from .debug import debug
+from .export import export
 
-# CLI App
+configure_memory()
+
 app = App(name="Segger")
 
-# Main segmentation
 app.command(segment)
-
-# Debugging utilities
 app.command(debug)
+app.command(export)
